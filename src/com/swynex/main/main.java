@@ -8,7 +8,7 @@ import com.swynex.model.Student;
 import com.swynex.service.StudentService;
 import com.swynex.exception.StudentNotFoundException;
 
-public class main 
+public class Main 
 	{
     static Scanner scanner = new Scanner(System.in);
     static StudentService studentService = new StudentService();
